@@ -128,7 +128,6 @@ with st.sidebar:
     st.markdown("🚀 Data Science Enthusiast")
     st.markdown("📧 [jsatya456@gmail.com](mailto:jssatya456@gmail.com)")
     st.markdown("🔗 [LinkedIn Profile](linkedin.com/in/satyaban-jena-ba1653276)") 
-    st.image("https://cdn-icons-png.flaticon.com/512/3135/3135715.png", width=40)
     st.markdown("Experienced in Data Science & Machine Learning.")
     st.caption("© 2024 Health AI Project")
 # --- MAIN LOGIC ---
