@@ -1,0 +1,2 @@
+Age,Sex,CP,Trestbps,Chol,Fbs,Restecg,Thalach,Exang,Oldpeak,Slope,Ca,Thal,Date,Patient Name,Result
+50,1,1,120,200,0,0,150,0,1.0,1,0,2,2025-12-02 00:09:02,Rahul,HIGH RISK: The patient shows signs of heart disease.
